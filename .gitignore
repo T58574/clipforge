@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tts_env/
+.env
+output/
+temp/
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.log

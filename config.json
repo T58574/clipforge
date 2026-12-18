@@ -1,0 +1,39 @@
+{
+  "transcription": {
+    "model_size": "base",
+    "language": "ru",
+    "word_timestamps": true
+  },
+  "audio_analysis": {
+    "sample_rate": 22050,
+    "hop_length": 512,
+    "silence_threshold": 0.01
+  },
+  "segmentation": {
+    "min_length": 30.0,
+    "max_length": 120.0,
+    "interest_threshold": 0.6,
+    "overlap_threshold": 10.0,
+    "speed": 1.0
+  },
+  "processing": {
+    "enable_transcription": true,
+    "enable_audio_analysis": true,
+    "enable_smart_segmentation": true,
+    "enable_scene_detection": true,
+    "scene_threshold": 30.0,
+    "fallback_mode": false
+  },
+  "postprocessing": {
+    "output_format": "9:16",
+    "use_background": true,
+    "background_type": "image",
+    "background_path": "",
+    "blur_strength": 10.0,
+    "main_video_ratio": "1:1",
+    "main_video_size": 0.8,
+    "main_video_position": "center",
+    "video_quality": "высокое",
+    "video_codec": "h264_amf"
+  }
+}

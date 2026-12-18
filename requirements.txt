@@ -1,0 +1,14 @@
+loguru>=0.7.0
+scenedetect>=0.6.2
+PyQt5>=5.15.0
+Pillow>=8.0.0
+# ИИ зависимости (опциональные)
+openai-whisper>=20231117
+librosa>=0.10.0
+numpy>=1.21.0,<1.25.0
+scipy>=1.7.0,<1.12.0
+soundfile>=0.12.0
+matplotlib>=3.5.0
+# Исправления для Windows
+numba>=0.56.0,<0.59.0
+llvmlite>=0.39.0,<0.42.0
